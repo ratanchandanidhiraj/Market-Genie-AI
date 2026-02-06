@@ -1,0 +1,8 @@
+{
+  "name": "MarketGenie AI",
+  "description": "An AI-powered platform that automatically generates and schedules marketing content by analyzing your business brand and goals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
